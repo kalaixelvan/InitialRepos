@@ -18,7 +18,7 @@ namespace MVCHome.Controllers
             return View();
         }
 
-        public IActionResult Privacy()
+        public IActionResult No_Privacy()
         {
             return View();
         }
